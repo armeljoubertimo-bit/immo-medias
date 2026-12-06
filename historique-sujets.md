@@ -10,3 +10,6 @@
 2026-12-09 | démarches | Les diagnostics obligatoires pour vendre votre logement | Diagnostic | Le DPE ; Électricité et gaz ; Plomb et amiante ; Risques et surface
 2026-12-11 | professionnel | Vendre avec un professionnel : vrai ou faux ? | Idée reçue | Plusieurs agences ; Ouvrir la porte ; Vendre seul
 2026-12-13 | engagement | Vendre d'abord ou acheter d'abord ? | Option | Vendre avant d'acheter ; Acheter avant de vendre ; Commencer par une estimation
+2026-12-08 | reel | Ne vendez pas avant d'avoir préparé ces 3 dossiers | Dossier | Titre de propriété ; Diagnostics ; Documents de copropriété
+2026-12-10 | reel | Pourquoi personne ne visite votre bien ? | Raison | Les photos ; Le prix ; L'annonce incomplète
+2026-12-12 | reel | Faut-il être présent pendant les visites ? | Conseil | Laisser l'acheteur se projeter ; Répondre aux questions techniques ; Le retour après visite
